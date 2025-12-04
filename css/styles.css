@@ -1,0 +1,194 @@
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+header a:first-child {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.1667;
+}
+
+header a:first-child .web {
+  color: #4d5ae5;
+}
+
+header a:first-child .studio {
+  color: #2e2f42;
+}
+
+nav {
+  margin: 10px 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #4d5ae5;
+}
+
+address {
+  font-style: normal;
+  display: flex;
+  gap: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+address a {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+address a:hover {
+  color: #4d5ae5;
+}
+
+.hero {
+  background-color: #2e2f42;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.0714;
+  margin-bottom: 30px;
+}
+
+.order-btn {
+  background-color: #4d5ae5;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.order-btn:hover {
+  background-color: #3b49c7;
+}
+
+.services {
+  padding: 60px 20px;
+  background-color: #f4f4fd;
+}
+
+.services h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.services p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.team h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1111;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.team li h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.team li p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.portfolio h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1111;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.portfolio li h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.portfolio li p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+li {
+  max-width: 250px;
+  text-align: center;
+}
+
+footer {
+  background-color: #2e2f42;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer a:first-child {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.1667;
+}
+
+footer a:first-child .web {
+  color: #4d5ae5;
+}
+
+footer a:first-child .studio {
+  color: white;
+}
+
+footer p:first-of-type {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
